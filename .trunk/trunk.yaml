@@ -4,7 +4,7 @@ cli:
 plugins:
   sources:
     - id: trunk
-      ref: v1.11.0-fork.6
+      ref: v1.12.0-fork.1
       uri: https://github.com/AndrewDongminYoo/trunk-plugins
 runtimes:
   enabled:
